@@ -27,8 +27,8 @@ Being that I have never tried to code a side scrolling game before, I forsee hav
 
 ## High-Level Learning & Action Outline
 As best you can, provide a general outline of how you will dedicate your time from now until mid-june.  You can outline in units of weeks for now.  For example, if you were to work towards creating an iOS application, an outline could look like this:
-- Design player sprite and enemies - 1 week
+- Design player sprite and enemies - 2 weeks
 - Practice with PyCharm - 2 weeks
 - Level design - 2 weeks
 - Development - 6 weeks
-- Testing and Fixing - 2 weeks
+- Testing and Fixing - 1 week
